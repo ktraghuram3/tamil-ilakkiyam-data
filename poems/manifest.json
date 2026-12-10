@@ -1,570 +1,612 @@
 {
-  "content_version": "2026.12.10-1",
-  "poets_index_sha256": "5518f0ad08473e774810d72ac1e555a660c6f6cd96e0e85db08c2264d1b8d063",
-  "starter_poems_sha256": "f9e89dd825dd03ce6f294fd463cfad2add989e3f3775c45a05ac15da713375f6",
-  "total_poets": 80,
-  "total_poems": 308002,
-  "total_gzip_bytes": 17316227,
+  "content_version": "2026.12.10-2",
+  "poets_index_sha256": "173b549feb5a402d3efd5608335daee1797417ac8788926987982443fb813de9",
+  "starter_poems_sha256": "b21d30a7e3107139b67d806b9796fd3768b57b4b9430c31ad13dd678b61956cf",
+  "total_poets": 86,
+  "total_poems": 125825,
+  "total_gzip_bytes": 13769473,
   "poets": [
     {
       "poet_id": "P001",
       "file": "P001.json.gz",
-      "poem_count": 26775,
-      "size_bytes": 1560242,
-      "sha256": "94fb1da55986797d7bdacc43219a23fed55473178373db2eadb90a9927bcc000"
+      "poem_count": 10469,
+      "size_bytes": 1140630,
+      "sha256": "04b3397f239e7c8b0f7552047ed9845bd47ea2ab9d6c0ede01fd49b1514e72b9"
     },
     {
       "poet_id": "P002",
       "file": "P002.json.gz",
-      "poem_count": 19471,
-      "size_bytes": 968447,
-      "sha256": "aefe75458b398fb888c328df4e8bb1f4bcc36d14bba2c0b08310ddddc2cd81b3"
+      "poem_count": 6216,
+      "size_bytes": 797697,
+      "sha256": "0f106adfae27b8bd0a0bdc369fce8d74074a333bce0c291904705743132dc2d8"
     },
     {
       "poet_id": "P003",
       "file": "P003.json.gz",
-      "poem_count": 8761,
-      "size_bytes": 402159,
-      "sha256": "4790e30da95c80f3508d4627da827fcfd52335bd42170d35a55dd281ee8a982c"
+      "poem_count": 2152,
+      "size_bytes": 284571,
+      "sha256": "b712c43c9de9d871f302b4e61a65234f3c389b574f86399051336af0ae3281e0"
     },
     {
       "poet_id": "P004",
       "file": "P004.json.gz",
-      "poem_count": 4539,
-      "size_bytes": 280173,
-      "sha256": "2e634f6e432af18451cb2f5edad3473aa0504cbfdbcfa68790ae9faeb2b8f207"
+      "poem_count": 1326,
+      "size_bytes": 58442,
+      "sha256": "31d6ad1276312a7b29fdd3120560c70289ce50844f981bdd238547f6a0131169"
     },
     {
       "poet_id": "P005",
       "file": "P005.json.gz",
-      "poem_count": 3986,
-      "size_bytes": 226233,
-      "sha256": "01fca91c05b8f9371d09398194fa71345cfd6340b911827a5e7979985a9fd551"
+      "poem_count": 775,
+      "size_bytes": 88632,
+      "sha256": "b761415556fdd51dd14136b79ee49eca458b08d8109a88a6b3f2def7d3a4168b"
     },
     {
       "poet_id": "P006",
       "file": "P006.json.gz",
-      "poem_count": 3633,
-      "size_bytes": 194252,
-      "sha256": "b6e38380597e761ad8ba2d4af5a9219b336e6ec2b8dca4ac338e21ab97257de8"
+      "poem_count": 673,
+      "size_bytes": 70972,
+      "sha256": "83fcaccbc9bbf8d0c61eba2dd7437b426b859ae1e6fd578f033b7fa75a53f47d"
     },
     {
       "poet_id": "P007",
       "file": "P007.json.gz",
-      "poem_count": 1787,
-      "size_bytes": 79040,
-      "sha256": "36690c4dabb0a5c89a146f988d4bd37d3b5900595af3e0712251ce5665eea4ac"
+      "poem_count": 536,
+      "size_bytes": 36246,
+      "sha256": "c0eae6a70b136fce6fd44b3060baf1e429284f6cb0ad1508ee7f615e33edc4f6"
     },
     {
       "poet_id": "P008",
       "file": "P008.json.gz",
-      "poem_count": 1014,
-      "size_bytes": 46756,
-      "sha256": "1fbbd4252368c0b04d071f889385dc581bde53e43e74972e3fac1753c747012f"
+      "poem_count": 493,
+      "size_bytes": 61121,
+      "sha256": "3256eeb3069f2aeaa5fa47d7d8db73d2db0e1565367caa8a535c66518242d280"
     },
     {
       "poet_id": "P009",
       "file": "P009.json.gz",
-      "poem_count": 22224,
-      "size_bytes": 1307881,
-      "sha256": "6d6bee06cb764767ae4daeb3a116ef1d0427a00d61cd230f5e737ebe2dba8f37"
+      "poem_count": 10396,
+      "size_bytes": 1102879,
+      "sha256": "dc0927b1e4d3b507396134bcab1f25b8c01a5248e47e302c1995f84dc593acff"
     },
     {
       "poet_id": "P010",
       "file": "P010.json.gz",
-      "poem_count": 21849,
-      "size_bytes": 1076979,
-      "sha256": "ec2dcaa15beef5c4b8a865c2862f7a0ae9d220301224e48b35c9fdb41d2e5593"
+      "poem_count": 8336,
+      "size_bytes": 625067,
+      "sha256": "27c35b58788146dd196768c6de58529378e30b86f12e5088b687d3234e565d8a"
     },
     {
       "poet_id": "P011",
       "file": "P011.json.gz",
-      "poem_count": 19658,
-      "size_bytes": 1220593,
-      "sha256": "db5e0ab470e9b83669a0c7105fea68984529f8ee604d10d85075df0a058bf181"
+      "poem_count": 8077,
+      "size_bytes": 983276,
+      "sha256": "eed398af2706440462863db8c7633f56b53c947e83d5e80023923e210d8db112"
     },
     {
       "poet_id": "P012",
       "file": "P012.json.gz",
-      "poem_count": 11906,
-      "size_bytes": 586537,
-      "sha256": "831cb748064a01d9e934e7596a3d6a391cba6c99167470407570e30246d09402"
+      "poem_count": 7988,
+      "size_bytes": 837823,
+      "sha256": "d4b2e3e524747f4f5f8b0a13aab4fcfca87dcca9d402a891d8f4d6494670de2b"
     },
     {
       "poet_id": "P013",
       "file": "P013.json.gz",
-      "poem_count": 11289,
-      "size_bytes": 683424,
-      "sha256": "e8106a04d5ccc913030dcf5f90fc05234f8c3992b3668ba344e170baddd78941"
+      "poem_count": 4977,
+      "size_bytes": 475123,
+      "sha256": "99053128a3f14605ed19508a5eef8ffa71c6eeb9e41e6123646b85893c3214b7"
     },
     {
       "poet_id": "P014",
       "file": "P014.json.gz",
-      "poem_count": 10972,
-      "size_bytes": 818187,
-      "sha256": "9195f755e15047b96666766c83182412d1ba8a618e402687decfe35f5a2a8713"
+      "poem_count": 4246,
+      "size_bytes": 546352,
+      "sha256": "1bb9bd020badf016d7fdd895f621b2cb91af64c91dc9b71060c89d5ab440e623"
     },
     {
       "poet_id": "P015",
       "file": "P015.json.gz",
-      "poem_count": 10921,
-      "size_bytes": 660168,
-      "sha256": "e38a28720e4239220d731e46385c79dccdaace6c4d7212938de0366b2f98ed79"
+      "poem_count": 4234,
+      "size_bytes": 446878,
+      "sha256": "1281740e17b3da57a52790d5dacf0e805ead1605901153b5ece0666e699d2b74"
     },
     {
       "poet_id": "P016",
       "file": "P016.json.gz",
-      "poem_count": 10346,
-      "size_bytes": 420286,
-      "sha256": "a0dd60dc6f544897fe9116eed0fdc993b188436f716f462109c5d70a3ed2c268"
+      "poem_count": 3947,
+      "size_bytes": 489804,
+      "sha256": "74e3fa68d2833dd50c79bf5eca6c74daf63750b5ee43213a70eeefdf8b116d02"
     },
     {
       "poet_id": "P017",
       "file": "P017.json.gz",
-      "poem_count": 9598,
-      "size_bytes": 573137,
-      "sha256": "1313a9de9aafa375d74a43e4c1740bd8f8db400ea54eac98de418fccaaabc0cb"
+      "poem_count": 3912,
+      "size_bytes": 510359,
+      "sha256": "e0e6fcfcf2f1cae449172a935b523eb33161c621fff58186dcdc30614ef1e78e"
     },
     {
       "poet_id": "P018",
       "file": "P018.json.gz",
-      "poem_count": 9245,
-      "size_bytes": 513361,
-      "sha256": "4ea460b46e85ce2e72a7ba435d2a8fe600c4efacf98cadfea9c100b4f1ea7f37"
+      "poem_count": 3769,
+      "size_bytes": 429343,
+      "sha256": "7ae006f8996259bf60e05ea3c9a53bab8177f4c5dfaa18bda3058de1ec3c14ba"
     },
     {
       "poet_id": "P019",
       "file": "P019.json.gz",
-      "poem_count": 6613,
-      "size_bytes": 462597,
-      "sha256": "df3e42b5550fa54b15b996143a77a726bba55047bf187ad0d0d7d96a6100f8b6"
+      "poem_count": 3091,
+      "size_bytes": 348959,
+      "sha256": "bf1c8ba0f46dc7db4dd8703ccb295b3dcde7fa87184890921019d232fe77ffbd"
     },
     {
       "poet_id": "P020",
       "file": "P020.json.gz",
-      "poem_count": 6365,
-      "size_bytes": 322133,
-      "sha256": "95cb1ac2cfcfc58dfe7c3a123758929af91f8e2e2beffb5d71f51ff5e3cdda32"
+      "poem_count": 3068,
+      "size_bytes": 313001,
+      "sha256": "d29f3f0f4618bd406f74922d3267389d5062f1c300ae645e183dace645f88632"
     },
     {
       "poet_id": "P021",
       "file": "P021.json.gz",
-      "poem_count": 5803,
-      "size_bytes": 281246,
-      "sha256": "f1e84e410d43c1fbe24321bc816048e90c5c3ad052151fbfdcc557f63f13f295"
+      "poem_count": 2907,
+      "size_bytes": 277113,
+      "sha256": "627b5b35fb73a4d759bb1097b234cc3e2d74cd703e05466818a5818703a99f3c"
     },
     {
       "poet_id": "P022",
       "file": "P022.json.gz",
-      "poem_count": 5555,
-      "size_bytes": 263038,
-      "sha256": "9ddbc0883856f7b1e8730a4145edef9e68ee35c137569d88a9dab0117112af81"
+      "poem_count": 2797,
+      "size_bytes": 236860,
+      "sha256": "a6c847b08d011e13eebff338fca77ea1f2a2235ac0cb41d947bc942723368898"
     },
     {
       "poet_id": "P023",
       "file": "P023.json.gz",
-      "poem_count": 5537,
-      "size_bytes": 284077,
-      "sha256": "15c9a54b5a180d2dc6912b686e08f7ba639dee32146faba9df8abacf02e35348"
+      "poem_count": 2384,
+      "size_bytes": 272583,
+      "sha256": "e4259091afb58d8789673a2a748832989e2088a6644b6d24c36f1d1cd4c0c907"
     },
     {
       "poet_id": "P024",
       "file": "P024.json.gz",
-      "poem_count": 5264,
-      "size_bytes": 292472,
-      "sha256": "090d27483224a4fa90c8cf292d6b2699dbfb5e2f28f34c85f6eb4f0f0eb43e81"
+      "poem_count": 2273,
+      "size_bytes": 229836,
+      "sha256": "fc132c9ce725baa597961c8c0fa796019273f2d8e30bb26655e5b7ab43481c31"
     },
     {
       "poet_id": "P025",
       "file": "P025.json.gz",
-      "poem_count": 4490,
-      "size_bytes": 453377,
-      "sha256": "7561bd0b2b46f204a71133d62f73650a1eb838957f0aefcd2cd3f91dd3f50307"
+      "poem_count": 2158,
+      "size_bytes": 220630,
+      "sha256": "3301c33d08f06ed6a8c6c569937e5657ecd49e78cf1a73445d60424ad4173e14"
     },
     {
       "poet_id": "P026",
       "file": "P026.json.gz",
-      "poem_count": 4051,
-      "size_bytes": 268435,
-      "sha256": "26168ae5ff0f4a044ac22d33efe706c0f5006db4767e55147748e5d4a08ca4fc"
+      "poem_count": 2014,
+      "size_bytes": 214652,
+      "sha256": "73325722c91f6ae1b1389fc7eb9a22067951997271872acb260c5dffae53a942"
     },
     {
       "poet_id": "P027",
       "file": "P027.json.gz",
-      "poem_count": 3960,
-      "size_bytes": 151031,
-      "sha256": "f7976d988c08b44679e89fc434674686a5aa19a31c12bfbaa88b278219669e1b"
+      "poem_count": 1916,
+      "size_bytes": 310054,
+      "sha256": "32953226504aae7b6046be3810a4cab54af63ecd2dce9cc75b251059bf26d6ff"
     },
     {
       "poet_id": "P028",
       "file": "P028.json.gz",
-      "poem_count": 3852,
-      "size_bytes": 203137,
-      "sha256": "46fccb12a976154f62d6d4fa543d37dfe03e3a672db39f28240b7116dfe4b222"
+      "poem_count": 1474,
+      "size_bytes": 120640,
+      "sha256": "c7077ae4819bc3ab2bd6d3448668f4c29eee5ce02ba86f3d190d4cc6064db5cf"
     },
     {
       "poet_id": "P029",
       "file": "P029.json.gz",
-      "poem_count": 3693,
-      "size_bytes": 158971,
-      "sha256": "028f89064b27add0bc5583c7af1e1278511da1d2fb58ce3a7ada44916f3869f9"
+      "poem_count": 1339,
+      "size_bytes": 164758,
+      "sha256": "441086125e99d4264cafe12cdee1ab8172cdf6054f675974501dd3743258bb94"
     },
     {
       "poet_id": "P030",
       "file": "P030.json.gz",
-      "poem_count": 3306,
-      "size_bytes": 162809,
-      "sha256": "de56be5492680c4f022d49e5fbab4ed9457af633f51b951d499ae5e0f6e2bff1"
+      "poem_count": 1114,
+      "size_bytes": 121270,
+      "sha256": "45f07bdc1fc816e837170b2dab1be7f2acb695b9365be79a628bc51e6221445f"
     },
     {
       "poet_id": "P031",
       "file": "P031.json.gz",
-      "poem_count": 2827,
-      "size_bytes": 147825,
-      "sha256": "89b9be312a16cfd29b6de3abaf0d9979a4c89f617a50ff3ef2575e25d69879e3"
+      "poem_count": 989,
+      "size_bytes": 86158,
+      "sha256": "ceee43b11a499afcf92293bee7df11ba75691a47beffca138630295bcc793fe6"
     },
     {
       "poet_id": "P032",
       "file": "P032.json.gz",
-      "poem_count": 2693,
-      "size_bytes": 258226,
-      "sha256": "4fc698829f9b2847817e5ae7b73a00e97e8287c3e221139edd19d16488262d28"
+      "poem_count": 962,
+      "size_bytes": 117014,
+      "sha256": "ad66539190840f6d657694ef2d8fdbcd9f529150512b74d9c8f98f44c4850091"
     },
     {
       "poet_id": "P033",
       "file": "P033.json.gz",
-      "poem_count": 2434,
-      "size_bytes": 116461,
-      "sha256": "eb9c546352f6f922aca814cf45159078dee6385cc2631ca55dac065920546de9"
+      "poem_count": 808,
+      "size_bytes": 66635,
+      "sha256": "76a11e8069d1d17ec9d4af5d4419ebb8a8253079d1ce1e9aef46c1adabaecf4e"
     },
     {
       "poet_id": "P034",
       "file": "P034.json.gz",
-      "poem_count": 1882,
-      "size_bytes": 135076,
-      "sha256": "c4b77144b7a27d88322a0b3eda046199afb3a7d2284533bb6b308e00c02d2b14"
+      "poem_count": 769,
+      "size_bytes": 106081,
+      "sha256": "c38f620353470ac1c078868a1f1a4d9b20e340ed52444b56730c327d71744c5a"
     },
     {
       "poet_id": "P035",
       "file": "P035.json.gz",
-      "poem_count": 1822,
-      "size_bytes": 110246,
-      "sha256": "4fb9cbd3a0f3d208eb20e8c7200f4578e82babca2afd373762e84d691b77dc94"
+      "poem_count": 767,
+      "size_bytes": 99888,
+      "sha256": "3bb83a73350d2a59b0e4286a77bcbe5b83b0b9e0c71a2d5bb55c38e216773902"
     },
     {
       "poet_id": "P036",
       "file": "P036.json.gz",
-      "poem_count": 1514,
-      "size_bytes": 98583,
-      "sha256": "875fe2fb213e76bccc0e8309c9a2c341579dc651ca456d83537702d58cf0c304"
+      "poem_count": 692,
+      "size_bytes": 74863,
+      "sha256": "1cb344b49e17da6f1b52c5bb56fa33be88b408ab47ef4e71eba43a92f5a6b369"
     },
     {
       "poet_id": "P037",
       "file": "P037.json.gz",
-      "poem_count": 1492,
-      "size_bytes": 80310,
-      "sha256": "4bcf080731e5d95d715ee5a4009c391d462b5f8d33fe3d7c2b48ce4681f55386"
+      "poem_count": 669,
+      "size_bytes": 62577,
+      "sha256": "89937cd6239b8b8d51f702256aa81c49c04ba4b7398cda1c49aaaeb7751567c6"
     },
     {
       "poet_id": "P038",
       "file": "P038.json.gz",
-      "poem_count": 1408,
-      "size_bytes": 66838,
-      "sha256": "cf21ea3bcd880187b0d1b31cf36562682db7696ee55fd3d8837c600aa6744d60"
+      "poem_count": 654,
+      "size_bytes": 94638,
+      "sha256": "8f6cf9231f2a31d22624fda11b742f3be6ebf3606f1ee0ac88984479e53f9961"
     },
     {
       "poet_id": "P039",
       "file": "P039.json.gz",
-      "poem_count": 1304,
-      "size_bytes": 69238,
-      "sha256": "03a568a6e7704e3e75cc5209ddcfcf912a1a6ecde7699c9abdf0d7c129557171"
+      "poem_count": 629,
+      "size_bytes": 81949,
+      "sha256": "dcdcfa92c0f6a46348d2cbf25de6ae6761c061bf047985f62fb4a47296f50078"
     },
     {
       "poet_id": "P040",
       "file": "P040.json.gz",
-      "poem_count": 1290,
-      "size_bytes": 77287,
-      "sha256": "beafc6bcd9c7b0f3ad782897228e48fe3a09ce948017bb67370e57221890f95d"
+      "poem_count": 613,
+      "size_bytes": 64681,
+      "sha256": "bb3d6d00d99d9888591377e6f27c68fb917d833f5878da3f7efa51c7825cebc1"
     },
     {
       "poet_id": "P041",
       "file": "P041.json.gz",
-      "poem_count": 1280,
-      "size_bytes": 71281,
-      "sha256": "fec11ecaff797e3a8720bf4763e5bde2d8eb348e755515cc457e2d56b53df7cb"
+      "poem_count": 527,
+      "size_bytes": 50610,
+      "sha256": "58990d1827c094b74a8acc38778e23c308eb8f7a7b6e38db31c7b1f45354d5d2"
     },
     {
       "poet_id": "P042",
       "file": "P042.json.gz",
-      "poem_count": 1245,
-      "size_bytes": 70654,
-      "sha256": "b10c96124fdde1230494c3042ff249ebed51bc523f33d398256251990d5b895e"
+      "poem_count": 521,
+      "size_bytes": 57350,
+      "sha256": "ded6aaa7780768f1cafeb97a0d2bf82b6f27cdf1c37fe0e669f2e40c5ebdfabf"
     },
     {
       "poet_id": "P043",
       "file": "P043.json.gz",
-      "poem_count": 1076,
-      "size_bytes": 59033,
-      "sha256": "e6515e3bf555a879b15f054549c0c3f3d05bd526f446f160ed2e70b33f4f6cb9"
+      "poem_count": 498,
+      "size_bytes": 35519,
+      "sha256": "e595ade8e668fb2908eab92392f839d4e1c6e93ff5460173e2e2a16f8fb0e09a"
     },
     {
       "poet_id": "P044",
       "file": "P044.json.gz",
-      "poem_count": 1027,
-      "size_bytes": 52146,
-      "sha256": "5a120855e8f0e6e8681f1688c9849efc8543eaa8da0175ff274165ebfcdeb9c3"
+      "poem_count": 477,
+      "size_bytes": 87711,
+      "sha256": "00e9a7129b44ee6f370c543978d43080ec7757bd4df9ec0670492bbabedaa337"
     },
     {
       "poet_id": "P045",
       "file": "P045.json.gz",
-      "poem_count": 1025,
-      "size_bytes": 52948,
-      "sha256": "fa46179fbd6151a1ec2b297aa577ec0562d05d8b53e3f856917577cee5f136f1"
+      "poem_count": 455,
+      "size_bytes": 68924,
+      "sha256": "18377e3fef1513a5bd17ad7cd930f83b65ea0c38cd6d8710b4888f19fb02acd1"
     },
     {
       "poet_id": "P046",
       "file": "P046.json.gz",
-      "poem_count": 1012,
-      "size_bytes": 41107,
-      "sha256": "715e4e3a672da84acf7a23cb2bfb233193ba07767b54070f04a733470d271e52"
+      "poem_count": 441,
+      "size_bytes": 38777,
+      "sha256": "a8ebf75127b55ef87f51fec7a05bda93799c6a047f65e92d305dbed0cf3f2af3"
     },
     {
       "poet_id": "P047",
       "file": "P047.json.gz",
-      "poem_count": 1011,
-      "size_bytes": 71524,
-      "sha256": "21d26c01a65cfd6bf91366b1d9ce4d2a0aa928366635635e96a39e9d429cbc93"
+      "poem_count": 438,
+      "size_bytes": 52180,
+      "sha256": "8fb30cf6d5fc6684a84864464678bbb223da79dc54724edd89669cdb3e17472d"
     },
     {
       "poet_id": "P048",
       "file": "P048.json.gz",
-      "poem_count": 995,
-      "size_bytes": 51520,
-      "sha256": "0785fdc997a88e4f29719a7d59b1cd779e9dfdb63cd990f448ee8937bb62d484"
+      "poem_count": 438,
+      "size_bytes": 59166,
+      "sha256": "f57c774f7842baed17124bf02f546f0d479040fa88f0562d8fd71051cbb0710c"
     },
     {
       "poet_id": "P049",
       "file": "P049.json.gz",
-      "poem_count": 980,
-      "size_bytes": 49042,
-      "sha256": "ce86bc0f0a9ef5c6300b7e3b77186d0f3a3a03db752fad69f04c737c8f71fb42"
+      "poem_count": 407,
+      "size_bytes": 29736,
+      "sha256": "ebe0a7e4b833dd19c7724815e073eb39ba04ed0d9bfc3ac619fabeb75e1a8a54"
     },
     {
       "poet_id": "P050",
       "file": "P050.json.gz",
-      "poem_count": 930,
-      "size_bytes": 50308,
-      "sha256": "5ec90bea8e391d458f979195039a82ebf25a80c00acfc17693427e1f88ca9943"
+      "poem_count": 400,
+      "size_bytes": 36247,
+      "sha256": "a2081fab378d8c92c43eb9c9a1b1e602d0f6e0808575f40ac320de760d5cb08e"
     },
     {
       "poet_id": "P051",
       "file": "P051.json.gz",
-      "poem_count": 889,
-      "size_bytes": 58823,
-      "sha256": "ea68fea11ff58af0ee7400f46cfc39ea9097d320cf057db4af7ed0a55531f014"
+      "poem_count": 378,
+      "size_bytes": 36561,
+      "sha256": "2da2da60d7d4fc6632c9cf737e6167edd623558ffae27501e5c2fae5db72fe83"
     },
     {
       "poet_id": "P052",
       "file": "P052.json.gz",
-      "poem_count": 886,
-      "size_bytes": 47506,
-      "sha256": "211d804875fd90dcfd272253d61fbd4cd1b88497b6a6ad20dd5c0ce5d15fd882"
+      "poem_count": 371,
+      "size_bytes": 26749,
+      "sha256": "f794f3720fbbca7eaef66a0f61f8ba301c828445de24a453360a334a4695b45a"
     },
     {
       "poet_id": "P053",
       "file": "P053.json.gz",
-      "poem_count": 820,
-      "size_bytes": 42537,
-      "sha256": "4f01055a35bf0cd91423b5b2f1e70e73a7ec78d18609a50357a3ac0716e78393"
+      "poem_count": 358,
+      "size_bytes": 40741,
+      "sha256": "3b29591570275c59f035f589e8d0f1e59bc6fe098d7d0435cc9871ce57de84b4"
     },
     {
       "poet_id": "P054",
       "file": "P054.json.gz",
-      "poem_count": 800,
-      "size_bytes": 37365,
-      "sha256": "99ce137baefeb13d5067e7f78c6a9607352231e12b3bffac9c38e347320c5bd3"
+      "poem_count": 352,
+      "size_bytes": 46164,
+      "sha256": "de90304b4b8672305e22dd8d24f4fda40be142023eba370037bccb978a617b95"
     },
     {
       "poet_id": "P055",
       "file": "P055.json.gz",
-      "poem_count": 795,
-      "size_bytes": 42771,
-      "sha256": "4ecc5727c83c5a45b0cf67de703d61fc6fbae02e9316521f4e07b10a438f8d00"
+      "poem_count": 320,
+      "size_bytes": 40153,
+      "sha256": "c7991853d05b5f3a6e67f42fa4bbcf94b2d7cb4e461f74eb3567cc2310ba8ecd"
     },
     {
       "poet_id": "P056",
       "file": "P056.json.gz",
-      "poem_count": 778,
-      "size_bytes": 37055,
-      "sha256": "dea893b4143585efc162ddb4971834ec9ede7a0807d1507a73fba6189ed5eea2"
+      "poem_count": 300,
+      "size_bytes": 39063,
+      "sha256": "1755536614feacd113b0953ed942ac21c91e4c68b54c7b3ff9e61ce264ca185a"
     },
     {
       "poet_id": "P057",
       "file": "P057.json.gz",
-      "poem_count": 773,
-      "size_bytes": 41347,
-      "sha256": "6ac60876d549472ad0ff6910c4a4269b75083504ec280ff998c1591a1c1fa13c"
+      "poem_count": 193,
+      "size_bytes": 31133,
+      "sha256": "f5cac109f2473fbcad4ec0a25d0e7d8626ccb9c7e351337dcd189cd84399eb23"
     },
     {
       "poet_id": "P058",
       "file": "P058.json.gz",
-      "poem_count": 640,
-      "size_bytes": 33920,
-      "sha256": "b16c5f14525f5d47288340a51e1fc8a7d60407abdfb10d12bece4e71bbf5271c"
+      "poem_count": 181,
+      "size_bytes": 26307,
+      "sha256": "05a1d0ec7e9db12c5ecf378c54f4841e6858938a26315c2dc99410b43afb7fb3"
     },
     {
       "poet_id": "P059",
       "file": "P059.json.gz",
-      "poem_count": 594,
-      "size_bytes": 30933,
-      "sha256": "e15527baf33e087afa0a31022ea9f9b30d1f2a1187b8484074d445a49bb2e96b"
+      "poem_count": 178,
+      "size_bytes": 16373,
+      "sha256": "4fb0cacccdc92407b23f26f132c92fa08adca8742a8d42584002441cd60a92e2"
     },
     {
       "poet_id": "P060",
       "file": "P060.json.gz",
-      "poem_count": 453,
-      "size_bytes": 23795,
-      "sha256": "8a3edff58dc63bb4b82fecbbc6672ea9a9bd5a2001797c64c7b5385ff65adbb1"
+      "poem_count": 152,
+      "size_bytes": 11823,
+      "sha256": "d3bde07429912319edb43f7ea5d1ecf3787731ce5eb25d6db842dabf6496a67e"
     },
     {
       "poet_id": "P061",
       "file": "P061.json.gz",
-      "poem_count": 444,
-      "size_bytes": 23090,
-      "sha256": "4a985bbee01331f67941824b6d4aeba0b794a84df0f378a2caa5c00a238c0ebd"
+      "poem_count": 149,
+      "size_bytes": 13777,
+      "sha256": "a173d43de0a69b37954da2b8a6089a7c0417e81b71e629f75664b9e652af51fd"
     },
     {
       "poet_id": "P062",
       "file": "P062.json.gz",
-      "poem_count": 407,
-      "size_bytes": 21452,
-      "sha256": "8479b1e6f66fed80aed9c250b1d6e17820a9b937d528e893c9438e12ea0d6b31"
+      "poem_count": 133,
+      "size_bytes": 21247,
+      "sha256": "dd7676390930e797dd6c5f115a5eb33c948d6147b0d121ae0a65f0f0be1112d2"
     },
     {
       "poet_id": "P063",
       "file": "P063.json.gz",
-      "poem_count": 395,
-      "size_bytes": 20504,
-      "sha256": "141bf2a5ede60d2225340a0b287372783b3b155fab0e0703772de6d6cf1900a5"
+      "poem_count": 128,
+      "size_bytes": 17430,
+      "sha256": "6675bec0fdfc3419a6dfd60adae0e561143a35f2cf34ce640acbdfd39bd5a76d"
     },
     {
       "poet_id": "P064",
       "file": "P064.json.gz",
-      "poem_count": 394,
-      "size_bytes": 19519,
-      "sha256": "6d2e1120baf7cb776d5795b8750336a4837c33c2a8bc1707a154f2bfdce67707"
+      "poem_count": 121,
+      "size_bytes": 17508,
+      "sha256": "3265a1dc6da6ca0999402393ccbd8370f140eea923f74f32a9e234b099b70c86"
     },
     {
       "poet_id": "P065",
       "file": "P065.json.gz",
-      "poem_count": 389,
-      "size_bytes": 22049,
-      "sha256": "56c008df792b82614f14e1aa7c091009c39d6bb3a4c02f7faca1caeb7625356d"
+      "poem_count": 117,
+      "size_bytes": 13919,
+      "sha256": "db64b331b6cb27c605e795f31725cab054635130e0b0aae4d82b408703b13fda"
     },
     {
       "poet_id": "P066",
       "file": "P066.json.gz",
-      "poem_count": 345,
-      "size_bytes": 17654,
-      "sha256": "1c26e5e01eea2f0cec7c435c53a680e448217ac7f59d3d308f06df36b12cf2e5"
+      "poem_count": 107,
+      "size_bytes": 7154,
+      "sha256": "1878a84bbc5571e046a5482a8a044977b89aa8f1966bba151d20356e56649b73"
     },
     {
       "poet_id": "P067",
       "file": "P067.json.gz",
-      "poem_count": 311,
-      "size_bytes": 19059,
-      "sha256": "f83bcae9376e0fa416b3e947a6e811ce568e721b08f98410b9ae8ad45efb1a40"
+      "poem_count": 106,
+      "size_bytes": 9977,
+      "sha256": "d4d268aa8ae8e627ac25755c54c1265a5d16eaf694383b18777ecf24d7fb27ee"
     },
     {
       "poet_id": "P068",
       "file": "P068.json.gz",
-      "poem_count": 294,
-      "size_bytes": 16314,
-      "sha256": "97016a49851d19ec32fa0c88ccdde6bc025c0b61f850ccde74bd4726972644ea"
+      "poem_count": 105,
+      "size_bytes": 26964,
+      "sha256": "23e85b0c50fa4db101d4bda61c1ace4c9a5b9437161d87cbfc5ae3b706e3747a"
     },
     {
       "poet_id": "P069",
       "file": "P069.json.gz",
-      "poem_count": 280,
-      "size_bytes": 12631,
-      "sha256": "38d5742ce227fdbce984701487ccb659da96d77b8a3de8292040752db30ba55f"
+      "poem_count": 104,
+      "size_bytes": 12542,
+      "sha256": "afbb4b1270d762493fccfabfdda6a35c7586e1ca0d336a7bd9389378c053d1a6"
     },
     {
       "poet_id": "P070",
       "file": "P070.json.gz",
-      "poem_count": 267,
-      "size_bytes": 17616,
-      "sha256": "a711ca57d85fe3c9b6dcf1439e587e3b9ac510961d3ffdfe0bb601a8a70f7eff"
+      "poem_count": 104,
+      "size_bytes": 11993,
+      "sha256": "71c6ff3f5610247d5d7b5bbb24562378b3abcd141ad8347b897233f3d9492b90"
     },
     {
       "poet_id": "P071",
       "file": "P071.json.gz",
-      "poem_count": 254,
-      "size_bytes": 15836,
-      "sha256": "19d57fe91ec26d9be425d21e06af4a27d17cfcf516a99a728f21cd40b0fbbd56"
+      "poem_count": 103,
+      "size_bytes": 26549,
+      "sha256": "bc54d32f96f98caf10ba7d76a0a973806e74c5aad8ec2f2c62e24b3451335299"
     },
     {
       "poet_id": "P072",
       "file": "P072.json.gz",
-      "poem_count": 215,
-      "size_bytes": 11367,
-      "sha256": "5cadd7778c36e13ff63d542f9a2033e6b9f4b0347e2f9f36fb773d56291c788b"
+      "poem_count": 101,
+      "size_bytes": 8846,
+      "sha256": "36854ce38876d27c9d9126392a69779bbb29fb426f35b6ec9725d9ddbeb079b5"
     },
     {
       "poet_id": "P073",
       "file": "P073.json.gz",
-      "poem_count": 176,
-      "size_bytes": 10811,
-      "sha256": "3eb656499777843202ba2b52cfdf0df1a97ed7d0c5f5efd357b85295237c12b3"
+      "poem_count": 74,
+      "size_bytes": 7825,
+      "sha256": "1146eb8d4799039973f8fccf6c1a51afa4704dd8db6ef3326447508d7a0016e2"
     },
     {
       "poet_id": "P074",
       "file": "P074.json.gz",
-      "poem_count": 172,
-      "size_bytes": 8627,
-      "sha256": "5344d5d0974a4e4965c294072250fb38afd584225c08f4ab53e26e09cda5bcc0"
+      "poem_count": 64,
+      "size_bytes": 14635,
+      "sha256": "37bebaabb82b53b4a1ccab3cba60943e6d5797f58dd8a8e7b963702dc278f553"
     },
     {
       "poet_id": "P075",
       "file": "P075.json.gz",
-      "poem_count": 139,
-      "size_bytes": 8186,
-      "sha256": "edbeee56e119b095625af9f46b435d308d3edce5bb5fa102b4f019704f834989"
+      "poem_count": 60,
+      "size_bytes": 13124,
+      "sha256": "8ca96cfa24265d05726c46faf848d0b41a6a97e5ede315a4e76c91fe16313526"
     },
     {
       "poet_id": "P076",
       "file": "P076.json.gz",
-      "poem_count": 135,
-      "size_bytes": 7962,
-      "sha256": "f758ace16d2af3d7fa553194b8476d9ce889d6c06881aa8657522c955ece5ba3"
+      "poem_count": 50,
+      "size_bytes": 6769,
+      "sha256": "bd53f6f5ae0472cba88f01a2a0f56134380182c175ccaefb8c2d6755d3d6ff44"
     },
     {
       "poet_id": "P077",
       "file": "P077.json.gz",
-      "poem_count": 127,
-      "size_bytes": 7377,
-      "sha256": "65f582441862991dc0e6b362b268aa10cc806e9eb9a3384045e9176e9609e215"
+      "poem_count": 39,
+      "size_bytes": 4704,
+      "sha256": "b8688fe7454065450e38706523952fd42c71e0a1b52cb75748d19f261fb3f672"
     },
     {
       "poet_id": "P078",
       "file": "P078.json.gz",
-      "poem_count": 67,
-      "size_bytes": 4706,
-      "sha256": "176d900ab42fb86c9d0a9ecb66bce4ede7bccefd6238c69f69d4bad790de7ce2"
+      "poem_count": 38,
+      "size_bytes": 5214,
+      "sha256": "ee52fcef79c87ef55d5ca6e8c5cb05a17e9f1acaf3fd343bb72dadcf61834440"
     },
     {
       "poet_id": "P079",
       "file": "P079.json.gz",
-      "poem_count": 39,
-      "size_bytes": 2981,
-      "sha256": "870342734d8aa529ba5cc222d2b0eac2deb0f150b506ff7ec0b974538b9181ef"
+      "poem_count": 33,
+      "size_bytes": 4258,
+      "sha256": "89ecdf7e2ebc5837b8b835b9f192f5d7a40a0645b5b4a4719b1d406ea66da522"
     },
     {
       "poet_id": "P080",
       "file": "P080.json.gz",
-      "poem_count": 14,
-      "size_bytes": 1603,
-      "sha256": "88241c8335190f765231dc10218bf20cabe99d851d04c1af99833e0746b565ba"
+      "poem_count": 28,
+      "size_bytes": 6651,
+      "sha256": "d5e5eba81bce8fbe9dc287e8b04001894e3edef7bba1471924bf9a8ca52e1f71"
+    },
+    {
+      "poet_id": "P081",
+      "file": "P081.json.gz",
+      "poem_count": 21,
+      "size_bytes": 1326,
+      "sha256": "219dabbd13e637b7f140186be5fc3c932b4231b31cacdc12776f835c9cf54977"
+    },
+    {
+      "poet_id": "P082",
+      "file": "P082.json.gz",
+      "poem_count": 17,
+      "size_bytes": 1785,
+      "sha256": "e73cb69209ccaa5a3449b4bdfc53f122f25fc239087769d216ec2e7a93c24faa"
+    },
+    {
+      "poet_id": "P083",
+      "file": "P083.json.gz",
+      "poem_count": 13,
+      "size_bytes": 2246,
+      "sha256": "fe52523c50ad1e1ddca99cb24162b3ab4d53da5644545690a1d1a2de83e999a6"
+    },
+    {
+      "poet_id": "P084",
+      "file": "P084.json.gz",
+      "poem_count": 7,
+      "size_bytes": 9988,
+      "sha256": "c1337a969a82ca96396a9fdbdd4159190e4b15a52ae3709b5347df589d271a64"
+    },
+    {
+      "poet_id": "P085",
+      "file": "P085.json.gz",
+      "poem_count": 6,
+      "size_bytes": 1246,
+      "sha256": "d127a27d23d87869be389d1749154749a8f5502a6aa5a307f8d6bfed5e58b913"
+    },
+    {
+      "poet_id": "P086",
+      "file": "P086.json.gz",
+      "poem_count": 3,
+      "size_bytes": 454,
+      "sha256": "eaab6d0c3f4877dc52705c79bc65bcd5a13031ffbea2c481f680c4847baa8c6a"
     }
   ]
 }
